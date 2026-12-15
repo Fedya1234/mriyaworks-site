@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fedir Danylov — Games I built</title>
+<meta name="description" content="Fedir Danylov — game builder: games designed and built end to end with AI agents. Gameplay videos and playable builds.">
+<link rel="icon" href="/favicon.svg">
+<style>
+  :root { --ink:#1d1d1f; --mute:#666; --acc:#b4471c; --soft:#f6ede8; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.5 -apple-system,"Helvetica Neue",Arial,sans-serif; color:var(--ink); background:#fffdfb; }
+  header { max-width:960px; margin:0 auto; padding:48px 24px 8px; }
+  h1 { font-size:34px; margin:0; letter-spacing:-.5px; }
+  .lead { font-size:19px; color:#333; max-width:720px; margin:8px 0 0; }
+  .links { margin-top:12px; font-size:15px; } .links a { color:var(--acc); margin-right:16px; text-decoration:none; font-weight:600; }
+  main { max-width:960px; margin:0 auto; padding:8px 24px 64px; }
+  .game { display:grid; grid-template-columns: 1.15fr 1fr; gap:28px; padding:36px 0; border-top:1px solid #eee; align-items:start; }
+  .media { display:flex; flex-direction:column; gap:8px; }
+  .video { aspect-ratio:16/9; background:#222 center/cover no-repeat; border-radius:12px; position:relative; overflow:hidden; }
+  .video.tall { aspect-ratio: 9/12; }
+  .yt { width:100%; aspect-ratio:16/9; border:0; border-radius:12px; background:#111; }
+  .yt.tall { aspect-ratio:9/16; max-width:340px; margin:0 auto; display:block; }
+  .shot { display:block; position:relative; } .shot img { width:100%; border-radius:12px; display:block; }
+  .shot span { position:absolute; left:12px; bottom:12px; background:rgba(0,0,0,.7); color:#fff; font-size:14px; font-weight:600; padding:6px 12px; border-radius:20px; }
+  .alt { font-size:13px; color:var(--mute); text-align:center; }
+  .thumbs { display:flex; gap:8px; } .thumbs img { width:calc(33.3% - 6px); border-radius:8px; object-fit:cover; aspect-ratio:1; }
+  h2 { margin:0; font-size:24px; }
+  .meta { color:var(--mute); font-size:14px; margin:2px 0 12px; }
+  .pill { display:inline-block; background:var(--soft); color:#8a3a17; font-size:12px; font-weight:700; border-radius:20px; padding:2px 10px; margin:0 6px 6px 0; }
+  dl { margin:0; } dt { font-weight:700; font-size:13px; text-transform:uppercase; letter-spacing:.8px; color:var(--acc); margin-top:12px; } dd { margin:2px 0 0; }
+  .cta { display:inline-block; margin-top:14px; background:var(--acc); color:#fff; padding:8px 16px; border-radius:8px; text-decoration:none; font-weight:600; font-size:15px; }
+  .how { background:var(--soft); border-radius:14px; padding:24px 28px; margin-top:24px; }
+  .how h2 { margin-bottom:8px; } .how ol { margin:0; padding-left:20px; } .how li { margin:6px 0; }
+  .note { font-size:13px; color:#a33; background:#fff3f0; border:1px dashed #e0a090; padding:8px 12px; border-radius:8px; margin-top:12px; }
+  @media (max-width:760px){ .game{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+<header>
+  <h1>Fedir Danylov — games I built</h1>
+  <p class="lead">I design and build whole games — vision, core loop, systems, game feel, release — as one person working with AI agents.
+  Humans make the decisions; AI makes them real faster. Every game here met real players.</p>
+  <div class="links"><a href="mailto:danylovfedir@gmail.com">danylovfedir@gmail.com</a><a href="cv.pdf">CV (PDF)</a><a href="https://www.linkedin.com/in/fedir-danylov-abb36a19a/">LinkedIn</a></div>
+  </header>
+
+<main>
+
+<section class="game">
+  <div class="media">
+    <iframe class="yt tall" src="https://www.youtube-nocookie.com/embed/qwMH2ccrBSM" title="Pipblade gameplay" allow="encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+    <div class="thumbs">
+      <img src="img/setting-forest-band.jpg" alt="Forest Band setting">
+      <img src="img/setting-jurassic-squad.jpg" alt="Jurassic Squad setting">
+      <img src="img/setting-night-shift-city-animals.jpg" alt="Night Shift setting">
+    </div>
+  </div>
+  <div>
+    <h2>Pipblade</h2>
+    <div class="meta">Dice auto-battler roguelike · Unity 6, 3D · Android · 2026 · in development</div>
+    <span class="pill">rhythm combat</span><span class="pill">original twist on a genre</span>
+    <dl>
+      <dt>The idea</dt><dd>Every die is a fighter in your squad. Roll, combos form, the squad pushes down a road of encounters. Five dice schools give builds worth chasing.</dd>
+      <dt>What is mine</dt><dd>The squad-of-dice concept; a rhythm combat mode — tap on the beat of a djembe circle for bonus damage, so a passive auto-battler gets a skill moment; one game in four art worlds, so the audience picks the setting before we pay for full art.</dd>
+      <dt>Met reality</dt><dd>Tested on paid traffic with real players. What they did in the first run showed where the game lost them; I rebuilt the first session around it and keep iterating.</dd>
+      <dt>How it was built</dt><dd>Headless combat simulator for balance, autoplay bot, ~1,900 automated tests on the core.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="game">
+  <div class="media">
+    <iframe class="yt" src="https://www.youtube-nocookie.com/embed/D8IAQVqRdQ0" title="Veggie Cats gameplay" allow="encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+    <div class="thumbs"><img src="img/veggiecats-2.jpg" alt=""><img src="img/veggiecats-1.jpg" alt=""><img src="img/veggiecats.jpg" alt=""></div>
+  </div>
+  <div>
+    <h2>Veggie Cats: Idle Farm Tycoon</h2>
+    <div class="meta">Idle tycoon · own IP · Unity · Android + Web · 2026</div>
+    <span class="pill">live on Google Play</span><span class="pill">playable in the browser</span>
+    <dl>
+      <dt>The idea</dt><dd>A crew of cats runs a farm of comically panicking vegetables. Funny in five seconds, no text to read.</dd>
+      <dt>Design work</dt><dd>A 14-spec retention programme: offline earnings, a session-start ritual, daily streak, production orders, prestige, endless quests.</dd>
+      <dt>Met reality</dt><dd>Paid-traffic tests showed three walls: a boss, a converter ladder and a daily button nobody noticed. I fixed them and tested again.</dd>
+      <dt>How it was built</dt><dd>Autoplay bot plays the real game at 6–20× overnight and logs every session; an analyser shows where players get stuck and where coins go.</dd>
+    </dl>
+    <a class="cta" href="https://mriyaworks.com/games/veggie-cats/">Play in the browser →</a>
+  </div>
+</section>
+
+<section class="game">
+  <div class="media">
+    <iframe class="yt" src="https://www.youtube-nocookie.com/embed/ZNP45-DSKxw" title="ZombTube gameplay" allow="encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe>
+    <div class="thumbs"><img src="img/zombtube-2.jpg" alt=""><img src="img/zombtube-1.jpg" alt=""><img src="img/zombtube.jpg" alt=""></div>
+  </div>
+  <div>
+    <h2>ZombTube: Last Hero Zombie War</h2>
+    <div class="meta">Survival shooter · Unity · Android + iOS · publisher YSO Corp</div>
+    <span class="pill">4.6★ on Google Play</span><span class="pill">live-ops</span>
+    <dl>
+      <dt>The idea</dt><dd>A fast zombie-survival shooter: one hero, waves, a skill draft every level-up, a weapon ladder that keeps changing how you fight.</dd>
+      <dt>My role</dt><dd>Concept to launch with a team of 4; found and signed the publisher. Since then: regular A/B tests, each one first played by a headless bot through thousands of sessions.</dd>
+    </dl>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.booblyc.zombtube">Google Play →</a>
+  </div>
+</section>
+
+<section class="game">
+  <div class="media">
+    <a class="shot" href="https://mriyaworks.com/interactive/"><img src="img/interactive-effects-webdemo.jpg" alt="Interactive Effects web demo"><span>Open it and move in front of your webcam →</span></a>
+  </div>
+  <div>
+    <h2>Interactive Effects</h2>
+    <div class="meta">Real-time fluid installation · Unity 6, shaders, body tracking · 2026</div>
+    <span class="pill">playable web demo</span><span class="pill">game feel</span>
+    <dl>
+      <dt>The idea</dt><dd>A wall of living paint. Your silhouette glows inside the fluid and your movement drives it like wind drives smoke. Worlds change every minute — water, fire, ink, galaxy — and the paint finally drains into a logo.</dd>
+      <dt>Why it is here</dt><dd>It is my purest study of feel: no rules, no score, only response to the body. Fluid solved in real time in a shader, webcam body tracking, a world editor.</dd>
+    </dl>
+    <a class="cta" href="https://mriyaworks.com/interactive/">Try it with your webcam →</a>
+  </div>
+</section>
+
+<section class="game">
+  <div class="media"><p class="alt">HellStrike was made under NDA, so there is no public footage.</p></div>
+  <div>
+    <h2>Earlier: co-op, prototypes, awards</h2>
+    <dl>
+      <dt>HellStrike, 2024</dt><dd>Mobile co-op/PvP third-person shooter, team of 8 (under NDA). Combat feel and Photon Quantum networking.</dd>
+      <dt>35 prototypes, 2020–2021</dt><dd>Rapid mobile prototypes for hyper-casual publishers. Best Game — Going Hyper '21 jam.</dd>
+      <dt>Incursion &amp; Monsters TD, 2013–2019</dt><dd>My own tower-defence series. Best Game on Solar2D — DevGAMM 2018; Best Game on a Custom Engine — Games Gathering 2018.</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="how">
+  <h2>How I work with AI</h2>
+  <ol>
+    <li><b>I decide:</b> what the game is, why the first minute is fun, how it feels, what to cut. Written as short design specs.</li>
+    <li><b>Agents implement</b> (Claude Code, Codex) — but only against tests. Core systems carry hundreds to thousands of automated checks.</li>
+    <li><b>Bots play first:</b> autoplay and headless simulations run thousands of sessions on every change, so balance and soft-locks are caught before a person plays.</li>
+    <li><b>Real players decide:</b> paid-traffic tests, A/B tests, retention. Whatever does not survive contact with players goes.</li>
+  </ol>
+</section>
+
+</main>
+</body>
+</html>
